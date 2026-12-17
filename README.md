@@ -4,6 +4,8 @@ You will demonstrate your skills by creating an app that will fetch data from an
 
 This is an individual assessment. All work must be your own. You will also be given feedback by code reviewers after your project submission.
 
+Project Live Link:- https://chinmaykitchen.ccbp.tech/
+
 ### Prerequisites
 
 #### UI Prerequisites
